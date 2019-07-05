@@ -8,7 +8,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "microbundle --jsx React.createElement",
+    "build": "node init && microbundle --jsx React.createElement",
     "test": "jest --verbose && codecov"
   },
   "repository": {
@@ -24,7 +24,7 @@
     "loading",
     "loader"
   ],
-  "author": "Fatih Kadir Akın <fatihkadirakin@gmail.com>",
+  "author": "Fatih Kadir Ak\u0131n <fatihkadirakin@gmail.com>",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/f/react-wait/issues"
